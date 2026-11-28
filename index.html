@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BentaBook</title>
+<meta name="description" content="BentaBook is a record-keeping app for sari-sari stores: sales, inventory, debts, and expenses.">
+<style>
+  :root {
+    --bg: #fff8e1;
+    --ink: #2b2b2b;
+    --muted: #6b5a2a;
+    --green: #087f5b;
+    --on-green: #ffffff;
+    --awning-red: #c8102e;
+    --awning-white: #ffffff;
+    --line: #f2c94c;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1b1a14;
+      --ink: #f3ecd2;
+      --muted: #c9bd93;
+      --green: #6fd3a8;
+      --on-green: #0b2a1c;
+      --awning-red: #b3162c;
+      --awning-white: #efe9d4;
+      --line: #6b5a1f;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+    display: flex;
+    flex-direction: column;
+  }
+  .awning {
+    height: 40px;
+    background: repeating-linear-gradient(90deg, var(--awning-red) 0 36px, var(--awning-white) 36px 72px);
+    border-bottom: 4px solid var(--line);
+    border-radius: 0 0 22px 22px;
+  }
+  main {
+    flex: 1;
+    width: 100%;
+    max-width: 34rem;
+    margin: 0 auto;
+    padding: 3rem 1.5rem 2rem;
+  }
+  h1 {
+    margin: 0 0 0.75rem;
+    font-size: 2.6rem;
+    line-height: 1.1;
+    letter-spacing: -0.01em;
+  }
+  p { margin: 0 0 1rem; max-width: 34rem; }
+  .fil { color: var(--muted); }
+  .links { margin-top: 2rem; }
+  .button {
+    display: inline-block;
+    padding: 0.8rem 1.4rem;
+    background: var(--green);
+    color: var(--on-green);
+    font-weight: 600;
+    text-decoration: none;
+    border-radius: 999px;
+  }
+  .button:hover { filter: brightness(1.08); }
+  .button:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+  footer {
+    padding: 1.25rem 1.5rem 1.75rem;
+    text-align: center;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+</style>
+</head>
+<body>
+  <div class="awning" aria-hidden="true"></div>
+  <main>
+    <h1>BentaBook</h1>
+    <p>A record-keeping app for sari-sari stores. Keep track of sales, inventory, debts, and expenses on your phone.</p>
+    <p class="fil" lang="fil">Talaan ng benta, stock, utang, at gastos para sa sari-sari store.</p>
+    <div class="links">
+      <a class="button" href="https://docs.google.com/document/d/1nnXSai6b3xgwK6-jac3p5iXLd18VzQ6IrwWA2i0puzE/edit?usp=drivesdk" target="_blank" rel="noopener">Privacy Policy</a>
+    </div>
+  </main>
+  <footer>&copy; 2026 BentaBook</footer>
+</body>
+</html>
